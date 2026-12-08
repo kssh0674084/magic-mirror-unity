@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainXR.unity
+    guid: 01de63443a5a8904ab3e68a45fd42de4
+  m_configObjects:
+    ByteDance.PICO.XR.Settings: {fileID: 11400000, guid: 3f96bd7db5b2f9747a483a9fd43670aa, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: d6523f00941d9c54995641659a9d50f4, type: 2}
