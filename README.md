@@ -15,6 +15,30 @@ PICO MR 应用：**真实相机画面 + 左手虚拟摄像机 + AI 实时转化*
 - **拍照/相册**：左扳机快门，照片保存在 `Application.persistentDataPath/photos`
 - **设置**：服务器地址、分辨率、画质、步数、虚拟键盘手动输入
 
+## 界面截图（PICO 模拟器）
+
+模拟器里没有真实相机，应用用内置人物测试视频代替透视画面：整个视野是人物视频，左手小屏幕从背景中按朝向裁剪一块，再显示 AI 转化结果。真机使用 PICO CameraPack 的真实相机，逻辑相同。
+
+### 风格切换 · 动漫风
+
+| 全景 | 近景 |
+| --- | --- |
+| ![](docs/screenshots/01-style-anime.png) | ![](docs/screenshots/02-style-anime-close.png) |
+
+### 人物替换
+
+| 黑西装少年 | 红围巾萌娃 |
+| --- | --- |
+| ![](docs/screenshots/04-character-blackhair.png) | ![](docs/screenshots/05-character-redscarf.png) |
+
+### 菜单
+
+| 风格切换页 | 人物替换页 |
+| --- | --- |
+| ![](docs/screenshots/03-style-menu.png) | ![](docs/screenshots/06-character-menu.png) |
+
+> 说明：截图中的背景餐厅视频是模拟器测试素材，用于在没有 PICO 相机时验证「背景 → 小屏幕裁剪 → AI 转化」链路；仓库不包含测试视频帧。真机运行时背景是头显透视相机。
+
 ## 技术栈
 
 - Unity 2022.3.62f3c1
